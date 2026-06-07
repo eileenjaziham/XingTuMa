@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="294.156" height="149.594" viewBox="0 0 294.156 149.594">
+  <path d="M47 48 L53 66 L72 66 L57 77 L63 96 L47 85 L31 96 L37 77 L22 66 L41 66 Z" fill="#f8f8f8"/>
+  <g fill="#f8f8f8">
+    <rect x="97" y="29" width="5" height="20" rx="2.5"/>
+    <rect x="97" y="64" width="5" height="20" rx="2.5"/>
+    <rect x="97" y="99" width="5" height="20" rx="2.5"/>
+  </g>
+  <text x="123" y="91" text-anchor="start"
+        font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif"
+        font-weight="700" font-size="45" fill="#f8f8f8">星途码</text>
+</svg>

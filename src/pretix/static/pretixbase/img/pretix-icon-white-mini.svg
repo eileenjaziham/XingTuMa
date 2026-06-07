@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="159.567" height="159.567" viewBox="0 0 159.567 159.567">
+  <defs>
+    <mask id="ticketMask">
+      <rect x="10" y="10" width="139.567" height="139.567" rx="18" fill="white"/>
+      <circle cx="10" cy="79.784" r="17" fill="black"/>
+      <circle cx="149.567" cy="79.784" r="17" fill="black"/>
+    </mask>
+  </defs>
+  <rect x="10" y="10" width="139.567" height="139.567" rx="18" fill="#3b1c4a" mask="url(#ticketMask)"/>
+  <path d="M52 36 L57 51 L73 51 L60 60 L65 76 L52 66 L39 76 L44 60 L31 51 L47 51 Z" fill="#ffffff"/>
+  <g fill="#ffffff">
+    <rect x="79" y="24" width="4.5" height="17" rx="2.25"/>
+    <rect x="79" y="55" width="4.5" height="17" rx="2.25"/>
+    <rect x="79" y="86" width="4.5" height="17" rx="2.25"/>
+    <rect x="79" y="117" width="4.5" height="17" rx="2.25"/>
+  </g>
+  <text x="79.784" y="113" text-anchor="middle"
+        font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif"
+        font-weight="700" font-size="35" fill="#ffffff">星途码</text>
+</svg>
